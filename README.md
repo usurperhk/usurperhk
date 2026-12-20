@@ -12,17 +12,23 @@
 
 ---
 
-### 🗺️ Mission log
+### 🗺️ Mission log: the last 12 months
+`1,400+ commits` · `13 services` · `Java · Kotlin · TypeScript · Python`
+
 ```text
-[MAIN]  Healthcare backend services on Cloud Run: Java 17, Spring Boot 3, PostgreSQL, Temporal
-[MAIN]  Field-level encryption SDK for JPA: AES-256-GCM, row-bound AAD, key versioning and
-        rotation, HMAC blind indexes so encrypted columns stay searchable
-[MAIN]  Hooked into Hibernate 6 internals: integrators, entity event listeners, custom JdbcTypes,
-        pluggable storage so jsonb and text[] columns encrypt without changing the schema
-[SIDE]  Multi-module Maven libraries published to Artifact Registry, versioned with Commitizen
-[SIDE]  CI forensics: traced a Maven cache repo-id mismatch, cut PR builds from 25 min to 5,
-        then added a guard so it can't come back
-[SIDE]  Real-Postgres integration tests that assert on what actually lands in the database
+[MAIN]  Healthcare platform: EMR, appointments, health camps with load-balanced booking,
+        analytics APIs, Temporal-driven notifications, all on Cloud Run
+[MAIN]  Pharmacy platform: cart, orders, order polling, care timeline, Redis caching
+[MAIN]  Payments: Razorpay payouts, payment webhooks, wallet and benefits APIs
+[MAIN]  Field-level encryption SDK for JPA: AES-256-GCM, row-bound AAD, key rotation,
+        HMAC blind indexes, Hibernate 6 listeners and custom JdbcTypes
+[SIDE]  Shared Spring Boot starters: Cloud Tasks, Redis distributed lock, HTTP client
+        with access logs, Temporal tracing and search attributes
+[SIDE]  Keyless CI/CD with Workload Identity Federation, artifact publishing, GCP resource
+        and secret provisioning pipelines
+[SIDE]  Cost and speed: Cloud Run scale-to-zero on dev, PR builds cut from 25 min to 5
+[SIDE]  AI services plumbing: Pub/Sub pipelines, classifier and prescription queues
+[SIDE]  Observability: Datadog agents and APM across services
 ```
 
 ### 🔫 Loadout
@@ -33,12 +39,18 @@
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
   <img src="https://img.shields.io/badge/Temporal-000000?style=for-the-badge&logo=temporal&logoColor=white" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 **Data and security**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/AES--256--GCM-111111?style=for-the-badge&logo=letsencrypt&logoColor=F2C14E" />
 </p>
 
@@ -46,6 +58,7 @@
 <p>
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pub%2FSub-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" />
