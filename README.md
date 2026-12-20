@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Anton&size=42&duration=2500&pause=900&color=F2C14E&center=true&vCenter=true&width=700&height=80&lines=MISSION+PASSED;RESPECT+%2B;HARSHIT+KUMAR" alt="Mission passed" />
 </p>
 
-<p align="center"><b>Backend engineer · Bengaluru · lives in Los Santos and the Wild West after hours</b></p>
+<p align="center"><b>Backend engineer · Bengaluru · splits off-hours between Vice City and the frontier</b></p>
 <p align="center"><i>"Lack of something to feel important about is almost the greatest tragedy a man may have."</i></p>
 
 <p align="center">
@@ -15,21 +15,22 @@
 ### 🗺️ Mission log: the last 12 months
 `1,400+ commits` · `13 services` · `Java · Kotlin · TypeScript · Python`
 
-```text
-[MAIN]  Healthcare platform: EMR, appointments, health camps with load-balanced booking,
-        analytics APIs, Temporal-driven notifications, all on Cloud Run
-[MAIN]  Pharmacy platform: cart, orders, order polling, care timeline, Redis caching
-[MAIN]  Payments: Razorpay payouts, payment webhooks, wallet and benefits APIs
-[MAIN]  Field-level encryption SDK for JPA: AES-256-GCM, row-bound AAD, key rotation,
-        HMAC blind indexes, Hibernate 6 listeners and custom JdbcTypes
-[SIDE]  Shared Spring Boot starters: Cloud Tasks, Redis distributed lock, HTTP client
-        with access logs, Temporal tracing and search attributes
-[SIDE]  Keyless CI/CD with Workload Identity Federation, artifact publishing, GCP resource
-        and secret provisioning pipelines
-[SIDE]  Cost and speed: Cloud Run scale-to-zero on dev, PR builds cut from 25 min to 5
-[SIDE]  AI services plumbing: Pub/Sub pipelines, classifier and prescription queues
-[SIDE]  Observability: Datadog agents and APM across services
-```
+| | Main missions | What got built |
+|:-:|---|---|
+| 🏥 | **Healthcare platform** | EMR, appointments, health camps, analytics |
+| 💊 | **Pharmacy platform** | Cart, orders, care timeline, Redis caching |
+| 💸 | **Payments** | Razorpay payouts, webhooks, wallets |
+| 🔐 | **Encryption SDK** | AES-256-GCM on JPA fields, key rotation, searchable blind indexes |
+
+### 🤠 Bounties collected
+| | Side jobs | Reward |
+|:-:|---|---|
+| 🧰 | **Spring Boot starters** | Cloud Tasks, Redis lock, HTTP client, Temporal tracing |
+| 🔑 | **Keyless CI/CD** | Workload Identity Federation, no service-account keys |
+| ⚡ | **Faster builds** | PR build cut from 25 min to 5 |
+| 💰 | **Cloud cost** | Cloud Run scale-to-zero on dev |
+| 🤖 | **AI plumbing** | Pub/Sub pipelines and queues |
+| 📡 | **Observability** | Datadog APM across services |
 
 ### 🔫 Loadout
 **Languages and frameworks**
@@ -82,7 +83,13 @@
 | [lld](https://github.com/usurperhk/lld): low-level design, one system at a time | 🔄 In progress |
 
 ### 🎮 Off duty
-Grand Theft Auto · Red Dead Redemption · anything open-world with a good story and a horse worth keeping.
+<p>
+  <img src="https://img.shields.io/badge/NOW_PLAYING-GTA_VI-E84A8B?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/ALL--TIME_FAVOURITE-Red_Dead_Redemption_2-B22222?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/HONOR-HIGH-F2C14E?style=for-the-badge&labelColor=111111" />
+</p>
+
+Vice City by night, the frontier by day. Still thinking about that ending, still keeping the horse.
 
 ### 📊 Stats
 <p align="center">
