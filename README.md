@@ -28,7 +28,6 @@
 | 🧰 | **Spring Boot starters** | Cloud Tasks, Redis lock, HTTP client, Temporal tracing |
 | 🔑 | **Keyless CI/CD** | Workload Identity Federation, no service-account keys |
 | ⚡ | **Faster builds** | PR build cut from 25 min to 5 |
-| 💰 | **Cloud cost** | Cloud Run scale-to-zero on dev |
 | 🤖 | **AI plumbing** | Pub/Sub pipelines and queues |
 | 📡 | **Observability** | Datadog APM across services |
 
